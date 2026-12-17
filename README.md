@@ -28,7 +28,7 @@ scikit-learn's `MLPClassifier`. 02 uses `scipy.stats`.
   different things is the point of the notebook.
 - **02** declines to compare R² across differently-transformed responses, and explains
   why that comparison is invalid. It argues for the transformed model on the grounds
-  that the linear one predicts negative range, not on a fit statistic — and then notes
+  that the linear one predicts negative range, not on a fit statistic, and then notes
   that its own reported Shapiro-Wilk p-value is optimistically biased, because the model
   was selected as the maximum p across five candidates.
 - **03** measures the standardise-before-cross-validation leak instead of asserting it:
@@ -61,7 +61,7 @@ Outputs are committed so the notebooks render on GitHub without being run.
 ## Data
 
 All datasets are public. Column names and category values are left exactly as the
-source provides them, including where they are in Portuguese — renaming them would
+source provides them, including where they are in Portuguese. Renaming them would
 break the code and misrepresent the source.
 
 `data/carros_eletricos.xlsx` is redistributed here for reproducibility. It is the
@@ -75,5 +75,5 @@ Repository](https://archive.ics.uci.edu) at runtime and redistribute nothing.
 
 ## Language
 
-The datasets and their column names are as published. Everything written by me —
-markdown, comments, plot labels — is in English.
+The datasets and their column names are as published. Everything written by me
+(markdown, comments, plot labels) is in English.
