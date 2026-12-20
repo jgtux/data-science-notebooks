@@ -12,7 +12,7 @@ by convention rather than by a criterion, that is stated rather than dressed up.
 | Notebook | Question | Data |
 |---|---|---|
 | [`01-rbnn-kernel-weighted-neighbours`](notebooks/01-rbnn-kernel-weighted-neighbours.ipynb) | How should the kernel width of a distance-weighted nearest-neighbour rule be chosen, and how much of its error is miscalibration rather than noise? | UCI Iris (53), UCI Abalone (1) |
-| [`02-ev-range-vs-acceleration`](notebooks/02-ev-range-vs-acceleration.ipynb) | Is the relationship between an electric car's 0–100 km/h time and its declared range linear, and do the regression assumptions hold? | [ev-database.org](https://ev-database.org) via Kaggle |
+| [`02-ev-range-vs-acceleration`](notebooks/02-ev-range-vs-acceleration.ipynb) | Is the relationship between an electric car's 0-100 km/h time and its declared range linear, and do the regression assumptions hold? | [ev-database.org](https://ev-database.org) via Kaggle |
 | [`03-breast-cancer-mlp`](notebooks/03-breast-cancer-mlp.ipynb) | How well does a small MLP separate malignant from benign tumours, and what does the error look like on the axis that matters clinically? | UCI Breast Cancer Wisconsin Diagnostic (17) |
 | [`04-fuzzy-c-means-iris`](notebooks/04-fuzzy-c-means-iris.ipynb) | What do soft cluster memberships look like where classes genuinely overlap, and how does the fuzzifier control the width of that boundary? | UCI Iris (53) |
 
@@ -66,7 +66,7 @@ break the code and misrepresent the source.
 
 `data/carros_eletricos.xlsx` is redistributed here for reproducibility. It is the
 *Electric Vehicle Dataset* published on Kaggle, scraped from
-[ev-database.org](https://ev-database.org) around 2020–21, with the column headers
+[ev-database.org](https://ev-database.org) around 2020-21, with the column headers
 translated to Portuguese and the values unchanged. Credit for the data belongs to
 ev-database.org; the licence in this repository covers my analysis, not their data.
 
